@@ -10,12 +10,12 @@ class ValidateFile(argparse.Action):
     def __call__(self, parser, namespace, values, option_string=None) -> None:
         f = pathlib.Path(values).resolve()
 
-        if not f.suffix.lower().endswith(
-                (
-                        ".bmp",
-                        ".png",
-                )
-        ):
+        extensions = (
+            ".bmp",
+            ".png",
+        )
+
+        if not f.suffix.lower().endswith(extensions):
             raise argparse.ArgumentError(self, "invalid extension")
 
         setattr(namespace, self.dest, f)
