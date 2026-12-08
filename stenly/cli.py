@@ -7,7 +7,7 @@ from stenly.actions import ValidateFile, ValidateLSB, ValidateMessage
 from stenly.consts import B, RGB
 
 parser = argparse.ArgumentParser(
-    prog=stenly.__name__,
+    prog="stenly",
     epilog="examples:"
            "\n\t%(prog)s cover.png -l 0 1 2 -m secret > stego.png"
            "\n\t%(prog)s stego.png -l 0 1 2",
