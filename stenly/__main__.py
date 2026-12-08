@@ -1,5 +1,3 @@
-"""LSB-based image steganography tool."""
-
 import io
 import itertools
 import math
