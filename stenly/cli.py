@@ -8,7 +8,6 @@ from stenly.consts import B, RGB
 
 parser = argparse.ArgumentParser(
     prog="stenly",
-    description="%(prog)s - lsb-based image steganography tool",
     epilog="examples:"
            "\n\t%(prog)s cover.png -l 0 1 2 -m secret > stego.png"
            "\n\t%(prog)s stego.png -l 0 1 2",
